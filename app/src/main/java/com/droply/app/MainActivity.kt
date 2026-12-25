@@ -72,7 +72,15 @@ class MainActivity : FragmentActivity() {
                 )
             }
 
+            val preservedResultOwner = androidx.activity.compose.LocalActivityResultRegistryOwner.current
+            val preservedBackOwner = androidx.activity.compose.LocalOnBackPressedDispatcherOwner.current
+            val extraLocals = buildList<androidx.compose.runtime.ProvidedValue<*>> {
+                if (preservedResultOwner != null) add(androidx.activity.compose.LocalActivityResultRegistryOwner provides preservedResultOwner)
+                if (preservedBackOwner != null) add(androidx.activity.compose.LocalOnBackPressedDispatcherOwner provides preservedBackOwner)
+            }.toTypedArray()
             CompositionLocalProvider(
+                *extraLocals,
+
                 LocalContext provides localizedContext,
                 LocalLayoutDirection provides layoutDirection,
                 LocalDensity provides scaledDensity
