@@ -1,4 +1,5 @@
 package com.droply.app.ui.share
+import androidx.compose.ui.hapticfeedback.HapticFeedbackType
 
 import android.os.Bundle
 import androidx.activity.ComponentActivity
