@@ -1,0 +1,338 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App Brand -->
+    <string name="app_name">Droply</string>
+    <string name="app_tagline">Your Digital Inbox</string>
+    <string name="app_brand_title">Droply — Your Digital Inbox</string>
+
+    <!-- Bottom Navigation Tabs -->
+    <string name="tab_home">Home</string>
+    <string name="tab_collections">Folders</string>
+    <string name="tab_triage">Triage</string>
+    <string name="tab_settings">Settings</string>
+
+    <!-- Default Collections -->
+    <string name="collection_videos">Videos</string>
+    <string name="collection_quick_links">Quick Links</string>
+    <string name="collection_photos">Photos</string>
+    <string name="collection_documents">Docs &amp; Files</string>
+    <string name="collection_notes">Texts &amp; Notes</string>
+    <string name="collection_unsorted">Unsorted</string>
+    <string name="collection_private_vault">Private Vault</string>
+
+    <!-- Platforms -->
+    <string name="platform_facebook">Facebook</string>
+    <string name="platform_youtube">YouTube</string>
+    <string name="platform_instagram">Instagram</string>
+    <string name="platform_tiktok">TikTok</string>
+    <string name="platform_x_twitter">X</string>
+    <string name="platform_telegram">Telegram</string>
+    <string name="platform_whatsapp">WhatsApp</string>
+    <string name="platform_linkedin">LinkedIn</string>
+    <string name="platform_github">GitHub</string>
+    <string name="platform_reddit">Reddit</string>
+    <string name="platform_web">Web</string>
+    <string name="platform_local">This Device</string>
+
+    <!-- Content Types -->
+    <string name="content_video">Video</string>
+    <string name="content_photo">Photo</string>
+    <string name="content_pdf">PDF</string>
+    <string name="content_document">Document</string>
+    <string name="content_link">Link</string>
+    <string name="content_text">Note</string>
+    <string name="content_audio">Audio</string>
+    <string name="content_file">File</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_skip">Skip</string>
+    <string name="onboarding_next">Next</string>
+    <string name="onboarding_start">Let\'s Start</string>
+    <string name="onboarding_slide1_title">Share from any app.. saved in a second</string>
+    <string name="onboarding_slide1_desc">Send links, reels, photos, PDFs, or notes straight to Droply without leaving what you\'re doing.</string>
+    <string name="onboarding_slide2_title">Auto-classified with Platform &amp; Type badges</string>
+    <string name="onboarding_slide2_desc">Every item gets dual smart badges — like Facebook + Video, PDF, or Photo — and lands in the right folder.</string>
+    <string name="onboarding_slide3_title">Everything offline + Biometric Vault</string>
+    <string name="onboarding_slide3_desc">Your files stay saved privately on your phone with instant search and a locked vault for sensitive items.</string>
+
+    <!-- Home Screen -->
+    <string name="home_shell_title">Warm Tactile Vault Ready</string>
+    <string name="home_shell_subtitle">Room database, FTS4 full-text search, smart classifiers, and RTL/LTR design tokens are initialized.</string>
+    <string name="home_stat_drops">Saved Items</string>
+    <string name="home_stat_folders">Folders</string>
+    <string name="home_stat_rules">Smart Rules</string>
+    <string name="home_empty_hint">Your box is empty.. Share any link, photo, or file from your phone to start</string>
+    <string name="home_add_first">Add your first item</string>
+    <string name="search_placeholder">Search your drops…</string>
+    <string name="search_clear">Clear search</string>
+    <string name="view_mode_masonry">Masonry</string>
+    <string name="view_mode_grid">Grid</string>
+    <string name="view_mode_list">List</string>
+    <string name="sort_label">Sort</string>
+    <string name="sort_newest">Newest</string>
+    <string name="sort_oldest">Oldest</string>
+    <string name="sort_largest">Largest</string>
+    <string name="sort_favorites">Favorites first</string>
+    <string name="no_results_title">No matching items</string>
+    <string name="no_results_subtitle">Try another search term or switch the filter chip.</string>
+    <string name="fab_quick_add">Quick Add</string>
+
+    <!-- Filter Chips -->
+    <string name="filter_all">All</string>
+    <string name="filter_links">Links</string>
+    <string name="filter_video">Video</string>
+    <string name="filter_photos">Photos</string>
+    <string name="filter_docs">Docs</string>
+    <string name="filter_texts">Texts</string>
+    <string name="filter_files">Files</string>
+    <string name="filter_unsorted">Unsorted</string>
+
+    <!-- Card Status & Overflow Menu -->
+    <string name="status_offline_ready">Offline ✓</string>
+    <string name="status_pending_archive">Pending archive</string>
+    <string name="status_reminder_set">Reminder set</string>
+    <string name="card_more_options">More options</string>
+    <string name="menu_open_link">Open Link Now</string>
+    <string name="menu_details_reader">Details &amp; Reader</string>
+    <string name="menu_rename">Rename</string>
+    <string name="menu_move_folder">Move to Folder</string>
+    <string name="menu_pin">Pin to top</string>
+    <string name="menu_unpin">Unpin</string>
+    <string name="menu_favorite">Add to Favorites</string>
+    <string name="menu_unfavorite">Remove Favorite</string>
+    <string name="menu_remind_later">Remind Later</string>
+    <string name="menu_move_vault">Move to Vault</string>
+    <string name="menu_delete">Delete</string>
+
+    <!-- Undo & Bulk Multi-Select -->
+    <string name="snackbar_moved_trash">Moved to Trash</string>
+    <string name="snackbar_moved_trash_plural">%1$d items moved to Trash</string>
+    <string name="snackbar_undo">Undo</string>
+    <string name="snackbar_saved">Saved to your box ✓</string>
+    <string name="snackbar_moved_vault">Moved to Private Vault</string>
+    <string name="snackbar_link_error">Couldn\'t open this link</string>
+    <string name="bulk_selected_count">%1$d selected</string>
+    <string name="bulk_close">Cancel selection</string>
+    <string name="bulk_move">Move</string>
+    <string name="bulk_tag">Tag</string>
+    <string name="bulk_favorite">Favorite</string>
+    <string name="bulk_delete">Delete</string>
+
+    <!-- Dialogs & Sheets -->
+    <string name="dialog_cancel">Cancel</string>
+    <string name="dialog_save">Save</string>
+    <string name="dialog_delete">Delete</string>
+    <string name="rename_title">Rename item</string>
+    <string name="rename_hint">Enter a custom title</string>
+    <string name="move_folder_title">Move to folder</string>
+    <string name="new_folder_name_hint">New folder name</string>
+    <string name="create_new_folder">Create new folder</string>
+    <string name="add_tag_title">Add tag</string>
+    <string name="add_tag_hint">e.g. Study, Recipe, Work</string>
+    <string name="reminder_title">Remind me later</string>
+    <string name="reminder_1h">In 1 hour</string>
+    <string name="reminder_3h">In 3 hours</string>
+    <string name="reminder_tomorrow">Tomorrow morning (9:00 AM)</string>
+    <string name="reminder_clear">Clear reminder</string>
+
+    <!-- Quick Add Sheet -->
+    <string name="quick_add_title">Add to Droply</string>
+    <string name="quick_add_tab_link">Link</string>
+    <string name="quick_add_tab_note">Note</string>
+    <string name="quick_add_tab_file">File</string>
+    <string name="quick_add_tab_folder">Folder</string>
+    <string name="quick_add_url_label">Paste URL</string>
+    <string name="quick_add_title_label">Custom title (optional)</string>
+    <string name="quick_add_preview_label">Auto-detected badge</string>
+    <string name="quick_add_save_link">Save Link</string>
+    <string name="quick_add_note_title_label">Note title (optional)</string>
+    <string name="quick_add_note_body_label">Write your note…</string>
+    <string name="quick_add_save_note">Save Note</string>
+    <string name="quick_add_pick_file_desc">Pick any photo, video, PDF, or document. Droply saves a private offline copy automatically.</string>
+    <string name="quick_add_pick_file_btn">Choose File from Phone</string>
+    <string name="quick_add_folder_label">Folder name</string>
+    <string name="quick_add_create_folder_btn">Create Folder</string>
+
+    <!-- Item Preview & Detail Screen -->
+    <string name="preview_open_external">Open Link Now</string>
+    <string name="preview_saved_offline">Stored offline on device</string>
+    <string name="preview_tags_label">Tags</string>
+    <string name="preview_size_label">File size</string>
+    <string name="preview_close">Close</string>
+    <string name="detail_back">Back</string>
+    <string name="detail_share">Share</string>
+    <string name="detail_notes_label">Personal notes</string>
+    <string name="detail_notes_hint">Write notes or thoughts about this item…</string>
+    <string name="detail_save_notes">Save Notes</string>
+    <string name="detail_add_tag">+ Tag</string>
+    <string name="detail_pdf_page">Page %1$d of %2$d</string>
+    <string name="detail_prev_page">Previous</string>
+    <string name="detail_next_page">Next</string>
+    <string name="detail_reader_title">Offline Reader</string>
+    <string name="detail_reader_pending">Offline article copy will be archived automatically when connected.</string>
+    <string name="detail_not_found">Item not found</string>
+    <string name="detail_zoom_hint">Pinch or double-tap to zoom</string>
+
+    <!-- Share Receiver Pill -->
+    <string name="share_pill_saved">Saved to your box ✓</string>
+    <string name="share_pill_saved_multiple">Saved %1$d items ✓</string>
+    <string name="share_pill_rename">Rename</string>
+    <string name="share_pill_move">Change Folder</string>
+    <string name="share_pill_vault">Vault</string>
+    <string name="share_pill_done">Done</string>
+    <string name="share_pill_duplicate">Already saved — save another copy?</string>
+    <string name="share_pill_save_copy">Save copy</string>
+    <string name="share_pill_new_folder">+ New folder</string>
+    <string name="share_pill_folder_prefix">Folder: %1$s</string>
+
+    <!-- Collections Screen -->
+    <string name="collections_shell_title">Your Folders</string>
+    <string name="collections_shell_subtitle">Auto &amp; custom folders stored locally on your device.</string>
+    <string name="collections_vault_subtitle">Locked with Biometrics &amp; PIN</string>
+    <string name="collections_system_badge">Default</string>
+    <string name="collections_vault_badge">Locked</string>
+    <string name="collections_items_count">%1$d items</string>
+    <string name="collections_add">New Folder</string>
+    <string name="collections_edit">Edit Folder</string>
+    <string name="collections_delete_confirm">Delete folder? Items inside will move safely to Unsorted.</string>
+    <string name="collections_icon_label">Icon</string>
+    <string name="collections_color_label">Color</string>
+    <string name="collections_empty_folder">No items in this folder yet.</string>
+    <string name="collections_vault_locked_info">Biometric Vault unlock arrives in the next step.</string>
+
+    <!-- Triage Screen -->
+    <string name="triage_shell_title">Smart Triage Inbox</string>
+    <string name="triage_shell_subtitle">All clear — nothing waiting in Unsorted right now.</string>
+    <string name="triage_pending_count">%1$d items waiting to be sorted</string>
+    <string name="triage_action_favorite">Favorite</string>
+    <string name="triage_action_move">Move</string>
+    <string name="triage_action_archive">Archive</string>
+    <string name="triage_hint">Swipe right: Favorite • Swipe left: Move • Swipe down: Archive</string>
+
+    <!-- Deep Search Screen -->
+    <string name="search_deep_title">Deep Search</string>
+    <string name="search_filter_platform">Platform</string>
+    <string name="search_filter_type">Type</string>
+    <string name="search_filter_folder">Folder</string>
+    <string name="search_filter_tags">Tags</string>
+    <string name="search_prompt_start">Type anything to search titles, notes, URLs, tags, and PDFs offline.</string>
+
+    <!-- Settings Shell -->
+    <string name="settings_shell_title">Settings</string>
+    <string name="settings_section_language">Language &amp; Direction</string>
+    <string name="settings_lang_arabic">Egyptian Arabic (RTL)</string>
+    <string name="settings_lang_english">English (LTR)</string>
+    <string name="settings_section_appearance">Appearance</string>
+    <string name="settings_theme_system">System</string>
+    <string name="settings_theme_light">Light</string>
+    <string name="settings_theme_dark">Dark</string>
+    <string name="settings_section_behavior">Behavior &amp; Capture</string>
+    <string name="settings_direct_link_open">Open links directly on tap</string>
+    <string name="settings_direct_link_open_desc">Launch Facebook, YouTube, or browser immediately</string>
+    <string name="settings_auto_archive">Auto-archive links offline</string>
+    <string name="settings_auto_archive_desc">Save readable copy and cover image locally</string>
+    <string name="settings_wifi_only">Archive on Wi-Fi only</string>
+    <string name="settings_wifi_only_desc">Wait for Wi-Fi before downloading snapshots</string>
+    <string name="settings_section_privacy">Privacy &amp; Vault</string>
+    <string name="settings_block_screenshots">Block screenshots in Vault</string>
+    <string name="settings_block_screenshots_desc">Protect vault items with FLAG_SECURE</string>
+    <string name="settings_section_about">About</string>
+    <string name="settings_version_label">Version %1$s</string>
+
+    <!-- Prompt 4: Reminders -->
+    <string name="reminder_channel_name">Droply Reminders</string>
+    <string name="reminder_notif_title">Time to check your saved drop</string>
+
+    <!-- Prompt 4: Highlights & Offline TTS -->
+    <string name="highlights_title">Highlights</string>
+    <string name="highlights_add_hint">Save a quote or key takeaway…</string>
+    <string name="highlights_note_hint">Optional note…</string>
+    <string name="highlights_save">Save Highlight</string>
+    <string name="highlights_empty">No highlights saved yet.</string>
+    <string name="tts_title">Offline Audio Reader</string>
+    <string name="tts_play">Play</string>
+    <string name="tts_stop">Stop</string>
+    <string name="tts_speed_label">Speed %1$s</string>
+    <string name="tts_no_text">No text available to read aloud yet.</string>
+
+    <!-- Prompt 4: Smart Rules -->
+    <string name="rules_title">Smart Rules</string>
+    <string name="rules_subtitle">Automatically sort incoming drops into the right folder.</string>
+    <string name="rules_add">New Rule</string>
+    <string name="rules_edit">Edit Rule</string>
+    <string name="rules_name_label">Rule name</string>
+    <string name="rules_condition_type">Condition</string>
+    <string name="rules_condition_value">Match value</string>
+    <string name="rules_target_folder">Target folder</string>
+    <string name="rules_auto_tag">Auto-tag (optional)</string>
+    <string name="rules_cond_platform">Platform equals</string>
+    <string name="rules_cond_domain">Domain contains</string>
+    <string name="rules_cond_extension">File extension</string>
+    <string name="rules_cond_keyword">Keyword contains</string>
+    <string name="rules_cond_type">Content type</string>
+
+    <!-- Prompt 4: Private Vault -->
+    <string name="vault_title">Private Vault</string>
+    <string name="vault_locked_desc">Protected by Biometrics &amp; PIN. Hidden from Home and Search.</string>
+    <string name="vault_unlock_biometric">Unlock with Biometrics</string>
+    <string name="vault_enter_pin">Enter Vault PIN</string>
+    <string name="vault_pin_hint">4–8 digits</string>
+    <string name="vault_pin_wrong">Incorrect PIN. Try again.</string>
+    <string name="vault_unlock_btn">Unlock</string>
+    <string name="vault_empty">Your Private Vault is empty.</string>
+    <string name="vault_move_out">Move out of Vault</string>
+    <string name="vault_set_pin_title">Set / Change Vault PIN</string>
+    <string name="vault_pin_saved">Vault PIN updated</string>
+
+    <!-- Prompt 4: Complete Settings -->
+    <string name="settings_manage_rules">Manage Smart Rules</string>
+    <string name="settings_manage_rules_desc">Auto-sort links, files, and videos on device</string>
+    <string name="settings_default_view">Default View Mode</string>
+    <string name="settings_font_scale">Text Size</string>
+    <string name="settings_font_small">Compact</string>
+    <string name="settings_font_normal">Normal</string>
+    <string name="settings_font_large">Large</string>
+    <string name="settings_biometric_enable">Enable Biometric unlock</string>
+    <string name="settings_biometric_enable_desc">Use fingerprint or face to open Vault</string>
+    <string name="settings_change_pin">Set or Change Vault PIN</string>
+    <string name="settings_section_data">Data &amp; Storage</string>
+    <string name="settings_storage_analyzer">Storage &amp; Duplicates</string>
+    <string name="settings_storage_analyzer_desc">Inspect largest files &amp; remove duplicates</string>
+    <string name="settings_auto_purge">Auto-purge read items (30 days)</string>
+    <string name="settings_auto_purge_desc">Spares pinned and favorite items</string>
+    <string name="settings_backup_export">Export Backup (ZIP + JSON)</string>
+    <string name="settings_backup_export_desc">Save all data, files &amp; thumbnails anywhere</string>
+    <string name="settings_backup_restore">Restore Backup (ZIP)</string>
+    <string name="settings_backup_restore_desc">Import a previous Droply backup cleanly</string>
+    <string name="settings_backup_done">Backup complete (%1$d items)</string>
+    <string name="settings_backup_failed">Backup failed. Please try again.</string>
+    <string name="settings_trash">Trash</string>
+    <string name="settings_trash_desc">Restore or permanently delete items</string>
+    <string name="settings_section_reminders_about">Reminders &amp; About</string>
+    <string name="settings_widget_guide_title">Home Screen Widget</string>
+    <string name="settings_widget_guide_desc">Long-press your home screen and add Droply for quick access.</string>
+
+    <!-- Prompt 4: Storage & Duplicates -->
+    <string name="storage_title">Storage &amp; Duplicates</string>
+    <string name="storage_total_used">Total local storage</string>
+    <string name="storage_largest_files">Largest Files</string>
+    <string name="storage_duplicates">Duplicate Links &amp; Files</string>
+    <string name="storage_no_duplicates">No duplicates found — your box is clean!</string>
+    <string name="storage_clean_dup">Remove</string>
+
+    <!-- Prompt 4: Trash -->
+    <string name="trash_title">Trash</string>
+    <string name="trash_empty">Trash is empty.</string>
+    <string name="trash_empty_all">Empty Trash</string>
+    <string name="trash_empty_confirm">Permanently delete all items in Trash? This cannot be undone.</string>
+    <string name="trash_restore">Restore</string>
+    <string name="trash_delete_forever">Delete Forever</string>
+
+
+    <!-- Prompt 5: Widget & Timeline -->
+    <string name="widget_title">Droply Box</string>
+    <string name="widget_quick_add">Quick Add +</string>
+    <string name="widget_empty">Share anything to see your latest drops here.</string>
+    <string name="home_columns_badge">%1$d cols</string>
+
+</resources>

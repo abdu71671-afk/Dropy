@@ -1,0 +1,338 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- App Brand -->
+    <string name="app_name">دروبلي</string>
+    <string name="app_tagline">صندوقك الرقمي</string>
+    <string name="app_brand_title">دروبلي — صندوقك الرقمي</string>
+
+    <!-- Bottom Navigation Tabs -->
+    <string name="tab_home">الرئيسية</string>
+    <string name="tab_collections">المجلدات</string>
+    <string name="tab_triage">الفرز</string>
+    <string name="tab_settings">الإعدادات</string>
+
+    <!-- Default Collections -->
+    <string name="collection_videos">فيديوهات</string>
+    <string name="collection_quick_links">روابط سريعة</string>
+    <string name="collection_photos">صور</string>
+    <string name="collection_documents">مستندات وملفات</string>
+    <string name="collection_notes">نصوص وملاحظات</string>
+    <string name="collection_unsorted">لسه متصنفش</string>
+    <string name="collection_private_vault">الخزنة الخاصة</string>
+
+    <!-- Platforms -->
+    <string name="platform_facebook">فيسبوك</string>
+    <string name="platform_youtube">يوتيوب</string>
+    <string name="platform_instagram">إنستجرام</string>
+    <string name="platform_tiktok">تيك توك</string>
+    <string name="platform_x_twitter">إكس</string>
+    <string name="platform_telegram">تليجرام</string>
+    <string name="platform_whatsapp">واتساب</string>
+    <string name="platform_linkedin">لينكدإن</string>
+    <string name="platform_github">جيت هاب</string>
+    <string name="platform_reddit">ريديت</string>
+    <string name="platform_web">الويب</string>
+    <string name="platform_local">الجهاز</string>
+
+    <!-- Content Types -->
+    <string name="content_video">فيديو</string>
+    <string name="content_photo">صورة</string>
+    <string name="content_pdf">PDF</string>
+    <string name="content_document">مستند</string>
+    <string name="content_link">رابط</string>
+    <string name="content_text">ملاحظة</string>
+    <string name="content_audio">صوت</string>
+    <string name="content_file">ملف</string>
+
+    <!-- Onboarding -->
+    <string name="onboarding_skip">تخطي</string>
+    <string name="onboarding_next">التالي</string>
+    <string name="onboarding_start">يلا نبدأ</string>
+    <string name="onboarding_slide1_title">شير من أي تطبيق.. وهنحفظه في ثانية</string>
+    <string name="onboarding_slide1_desc">ابعت روابط أو ريلز أو صور أو PDF أو ملاحظات لدروبلي علطول من غير ما تسيب اللي بتعمله.</string>
+    <string name="onboarding_slide2_title">تصنيف تلقائي بعلامة المنصة والنوع (فيسبوك + فيديو، PDF، صور)</string>
+    <string name="onboarding_slide2_desc">كل عنصر بياخد علامتين ذكيتين توضح مصدره ونوعه، ويتحط تلقائي في المجلد الصح.</string>
+    <string name="onboarding_slide3_title">كل حاجتك أوفلاين + خزنة بالبصمة</string>
+    <string name="onboarding_slide3_desc">ملفاتك محفوظة محلياً على موبايلك ببحث فوري، ومعاك خزنة مقفولة للحاجات الخاصة.</string>
+
+    <!-- Home Screen -->
+    <string name="home_shell_title">أساس الأرشيف الدافئ جاهز</string>
+    <string name="home_shell_subtitle">قاعدة بيانات Room مع البحث النصي السريع، مصنفات المنصات والنوع، ونظام الألوان والخطوط متجهزين بالكامل.</string>
+    <string name="home_stat_drops">العناصر المحفوظة</string>
+    <string name="home_stat_folders">المجلدات</string>
+    <string name="home_stat_rules">القواعد الذكية</string>
+    <string name="home_empty_hint">صندوقك فاضي لسه.. شير أي حاجة من موبايلك عشان تبدأ</string>
+    <string name="home_add_first">أضف أول عنصر</string>
+    <string name="search_placeholder">دور في حاجاتك…</string>
+    <string name="search_clear">امسح البحث</string>
+    <string name="view_mode_masonry">متداخل</string>
+    <string name="view_mode_grid">شبكة</string>
+    <string name="view_mode_list">قائمة</string>
+    <string name="sort_label">ترتيب</string>
+    <string name="sort_newest">الأحدث</string>
+    <string name="sort_oldest">الأقدم</string>
+    <string name="sort_largest">الأكبر حجماً</string>
+    <string name="sort_favorites">المفضلة أولاً</string>
+    <string name="no_results_title">مفيش نتايج مطابقة</string>
+    <string name="no_results_subtitle">جرب كلمة تانية أو غير الفلتر.</string>
+    <string name="fab_quick_add">إضافة سريعة</string>
+
+    <!-- Filter Chips -->
+    <string name="filter_all">الكل</string>
+    <string name="filter_links">روابط</string>
+    <string name="filter_video">فيديو</string>
+    <string name="filter_photos">صور</string>
+    <string name="filter_docs">مستندات</string>
+    <string name="filter_texts">نصوص</string>
+    <string name="filter_files">ملفات</string>
+    <string name="filter_unsorted">لسه متصنفش</string>
+
+    <!-- Card Status & Overflow Menu -->
+    <string name="status_offline_ready">أوفلاين ✓</string>
+    <string name="status_pending_archive">بانتظار الأرشفة</string>
+    <string name="status_reminder_set">في تذكير</string>
+    <string name="card_more_options">خيارات إضافية</string>
+    <string name="menu_open_link">افتح الرابط علطول</string>
+    <string name="menu_details_reader">التفاصيل والقارئ الأوفلاين</string>
+    <string name="menu_rename">سمّيه</string>
+    <string name="menu_move_folder">انقله لمجلد</string>
+    <string name="menu_pin">تثبيت فوق</string>
+    <string name="menu_unpin">فك التثبيت</string>
+    <string name="menu_favorite">أضف للمفضلة</string>
+    <string name="menu_unfavorite">شيل من المفضلة</string>
+    <string name="menu_remind_later">فكّرني بعدين</string>
+    <string name="menu_move_vault">انقل للخزنة</string>
+    <string name="menu_delete">حذف</string>
+
+    <!-- Undo & Bulk Multi-Select -->
+    <string name="snackbar_moved_trash">اتنقل لسلة المحذوفات</string>
+    <string name="snackbar_moved_trash_plural">اتنقل %1$d عنصر لسلة المحذوفات</string>
+    <string name="snackbar_undo">تراجع</string>
+    <string name="snackbar_saved">اتحفظ في صندوقك ✓</string>
+    <string name="snackbar_moved_vault">اتنقل للخزنة الخاصة</string>
+    <string name="snackbar_link_error">مش قادرين نفتح الرابط ده</string>
+    <string name="bulk_selected_count">متحدد %1$d</string>
+    <string name="bulk_close">إلغاء التحديد</string>
+    <string name="bulk_move">نقل</string>
+    <string name="bulk_tag">وسم</string>
+    <string name="bulk_favorite">مفضلة</string>
+    <string name="bulk_delete">حذف</string>
+
+    <!-- Dialogs & Sheets -->
+    <string name="dialog_cancel">إلغاء</string>
+    <string name="dialog_save">حفظ</string>
+    <string name="dialog_delete">حذف</string>
+    <string name="rename_title">سمّي العنصر</string>
+    <string name="rename_hint">اكتب اسم واضح ليك</string>
+    <string name="move_folder_title">انقله لمجلد</string>
+    <string name="new_folder_name_hint">اسم المجلد الجديد</string>
+    <string name="create_new_folder">اعمل مجلد جديد</string>
+    <string name="add_tag_title">أضف وسم</string>
+    <string name="add_tag_hint">مثلاً: مذاكرة، طبخ، شغل</string>
+    <string name="reminder_title">فكّرني بعدين</string>
+    <string name="reminder_1h">بعد ساعة</string>
+    <string name="reminder_3h">بعد 3 ساعات</string>
+    <string name="reminder_tomorrow">بكرة الصبح (9:00)</string>
+    <string name="reminder_clear">شيل التذكير</string>
+
+    <!-- Quick Add Sheet -->
+    <string name="quick_add_title">أضف لدروبلي</string>
+    <string name="quick_add_tab_link">رابط</string>
+    <string name="quick_add_tab_note">ملاحظة</string>
+    <string name="quick_add_tab_file">ملف</string>
+    <string name="quick_add_tab_folder">مجلد</string>
+    <string name="quick_add_url_label">حط الرابط هنا</string>
+    <string name="quick_add_title_label">اسم مخصص (اختياري)</string>
+    <string name="quick_add_preview_label">العلامة التلقائية</string>
+    <string name="quick_add_save_link">احفظ الرابط</string>
+    <string name="quick_add_note_title_label">عنوان الملاحظة (اختياري)</string>
+    <string name="quick_add_note_body_label">اكتب ملاحظتك…</string>
+    <string name="quick_add_save_note">احفظ الملاحظة</string>
+    <string name="quick_add_pick_file_desc">اختار أي صورة أو فيديو أو PDF أو ملف. دروبلي هيحفظ نسخة خاصة أوفلاين تلقائي.</string>
+    <string name="quick_add_pick_file_btn">اختار ملف من الموبايل</string>
+    <string name="quick_add_folder_label">اسم المجلد</string>
+    <string name="quick_add_create_folder_btn">اعمل المجلد</string>
+
+    <!-- Item Preview & Detail Screen -->
+    <string name="preview_open_external">افتح الرابط علطول</string>
+    <string name="preview_saved_offline">محفوظ أوفلاين على الجهاز</string>
+    <string name="preview_tags_label">الوسوم</string>
+    <string name="preview_size_label">حجم الملف</string>
+    <string name="preview_close">قفل</string>
+    <string name="detail_back">رجوع</string>
+    <string name="detail_share">مشاركة</string>
+    <string name="detail_notes_label">ملاحظاتك الشخصية</string>
+    <string name="detail_notes_hint">اكتب ملاحظاتك أو ملخصك عن العنصر ده…</string>
+    <string name="detail_save_notes">احفظ الملاحظات</string>
+    <string name="detail_add_tag">+ وسم</string>
+    <string name="detail_pdf_page">صفحة %1$d من %2$d</string>
+    <string name="detail_prev_page">السابقة</string>
+    <string name="detail_next_page">التالية</string>
+    <string name="detail_reader_title">القارئ الأوفلاين</string>
+    <string name="detail_reader_pending">النسخة الأوفلاين للمقال هتتأرشف تلقائي أول ما النت يرجع.</string>
+    <string name="detail_not_found">العنصر مش موجود</string>
+    <string name="detail_zoom_hint">اكبر أو صغر بصابعين أو دبل تاب</string>
+
+    <!-- Share Receiver Pill -->
+    <string name="share_pill_saved">اتحفظ في صندوقك ✓</string>
+    <string name="share_pill_saved_multiple">اتحفظ %1$d عنصر ✓</string>
+    <string name="share_pill_rename">سمّيه</string>
+    <string name="share_pill_move">غيّر المجلد</string>
+    <string name="share_pill_vault">للخزنة</string>
+    <string name="share_pill_done">تم</string>
+    <string name="share_pill_duplicate">موجود عندك قبل كده — حفظ نسخة تانية؟</string>
+    <string name="share_pill_save_copy">حفظ نسخة</string>
+    <string name="share_pill_new_folder">+ مجلد جديد</string>
+    <string name="share_pill_folder_prefix">مجلد: %1$s</string>
+
+    <!-- Collections Screen -->
+    <string name="collections_shell_title">مجلداتك</string>
+    <string name="collections_shell_subtitle">مجلدات تلقائية ومخصصة محفوظة محلياً على موبايلك.</string>
+    <string name="collections_vault_subtitle">مقفولة بالبصمة والرقم السري</string>
+    <string name="collections_system_badge">افتراضي</string>
+    <string name="collections_vault_badge">مقفولة</string>
+    <string name="collections_items_count">%1$d عنصر</string>
+    <string name="collections_add">مجلد جديد</string>
+    <string name="collections_edit">تعديل المجلد</string>
+    <string name="collections_delete_confirm">تمسح المجلد؟ العناصر اللي جواه هتتنقل بأمان لـ «لسه متصنفش».</string>
+    <string name="collections_icon_label">الأيقونة</string>
+    <string name="collections_color_label">اللون</string>
+    <string name="collections_empty_folder">المجلد ده لسه فاضي.</string>
+    <string name="collections_vault_locked_info">قفل الخزنة بالبصمة هيتفعل في الخطوة الجاية.</string>
+
+    <!-- Triage Screen -->
+    <string name="triage_shell_title">صندوق الفرز الذكي</string>
+    <string name="triage_shell_subtitle">كله تمام — مفيش حاجة مستنية الفرز دلوقتي.</string>
+    <string name="triage_pending_count">%1$d عنصر مستني التصنيف</string>
+    <string name="triage_action_favorite">مفضلة</string>
+    <string name="triage_action_move">انقل لمجلد</string>
+    <string name="triage_action_archive">أرشفة</string>
+    <string name="triage_hint">اسحب يمين: مفضلة • شمال: نقل لمجلد • لتحت: أرشفة</string>
+
+    <!-- Deep Search Screen -->
+    <string name="search_deep_title">البحث العميق</string>
+    <string name="search_filter_platform">المنصة</string>
+    <string name="search_filter_type">النوع</string>
+    <string name="search_filter_folder">المجلد</string>
+    <string name="search_filter_tags">الوسوم</string>
+    <string name="search_prompt_start">اكتب أي كلمة عشان تدور في العناوين والملاحظات والروابط والـ PDF أوفلاين.</string>
+
+    <!-- Settings Shell -->
+    <string name="settings_shell_title">الإعدادات</string>
+    <string name="settings_section_language">اللغة والاتجاه</string>
+    <string name="settings_lang_arabic">مصري (RTL)</string>
+    <string name="settings_lang_english">English (LTR)</string>
+    <string name="settings_section_appearance">المظهر</string>
+    <string name="settings_theme_system">تلقائي</string>
+    <string name="settings_theme_light">فاتح</string>
+    <string name="settings_theme_dark">داكن</string>
+    <string name="settings_section_behavior">السلوك والحفظ</string>
+    <string name="settings_direct_link_open">افتح الرابط علطول لما تدوس عليه</string>
+    <string name="settings_direct_link_open_desc">يفتح فيسبوك أو يوتيوب أو المتصفح فوراً</string>
+    <string name="settings_auto_archive">أرشفة الروابط تلقائي أوفلاين</string>
+    <string name="settings_auto_archive_desc">بيحفظ نسخة قابلة للقراءة وصورة الغلاف محلياً</string>
+    <string name="settings_wifi_only">الأرشفة على الواي فاي بس</string>
+    <string name="settings_wifi_only_desc">يستنى اتصال الواي فاي قبل تحميل النسخة</string>
+    <string name="settings_section_privacy">الخصوصية والخزنة</string>
+    <string name="settings_block_screenshots">منع تصوير الشاشة جوه الخزنة</string>
+    <string name="settings_block_screenshots_desc">بيحمي عناصر الخزنة بخاصية FLAG_SECURE</string>
+    <string name="settings_section_about">عن التطبيق</string>
+    <string name="settings_version_label">الإصدار %1$s</string>
+
+    <!-- Prompt 4: Reminders -->
+    <string name="reminder_channel_name">تذكيرات دروبلي</string>
+    <string name="reminder_notif_title">وقت مراجعة العنصر اللي حفظته</string>
+
+    <!-- Prompt 4: Highlights & Offline TTS -->
+    <string name="highlights_title">الاقتباسات والهايلايتس</string>
+    <string name="highlights_add_hint">احفظ جملة أو فكرة مهمة…</string>
+    <string name="highlights_note_hint">ملاحظة اختيارية…</string>
+    <string name="highlights_save">احفظ الاقتباس</string>
+    <string name="highlights_empty">مفيش اقتباسات محفوظة لسه.</string>
+    <string name="tts_title">القارئ الصوتي الأوفلاين</string>
+    <string name="tts_play">تشغيل</string>
+    <string name="tts_stop">إيقاف</string>
+    <string name="tts_speed_label">السرعة %1$s</string>
+    <string name="tts_no_text">مفيش نص جاهز للقراءة دلوقتي.</string>
+
+    <!-- Prompt 4: Smart Rules -->
+    <string name="rules_title">القواعد الذكية</string>
+    <string name="rules_subtitle">بتصنف أي حاجة جديدة تلقائي وتحطها في المجلد الصح.</string>
+    <string name="rules_add">قاعدة جديدة</string>
+    <string name="rules_edit">تعديل القاعدة</string>
+    <string name="rules_name_label">اسم القاعدة</string>
+    <string name="rules_condition_type">الشرط</string>
+    <string name="rules_condition_value">قيمة المطابقة</string>
+    <string name="rules_target_folder">المجلد المستهدف</string>
+    <string name="rules_auto_tag">وسم تلقائي (اختياري)</string>
+    <string name="rules_cond_platform">المنصة تساوي</string>
+    <string name="rules_cond_domain">الرابط يحتوي على</string>
+    <string name="rules_cond_extension">امتداد الملف</string>
+    <string name="rules_cond_keyword">كلمة مفتاحية</string>
+    <string name="rules_cond_type">نوع المحتوى</string>
+
+    <!-- Prompt 4: Private Vault -->
+    <string name="vault_title">الخزنة الخاصة</string>
+    <string name="vault_locked_desc">مقفولة بالبصمة والرقم السري ومخفية من الرئيسية والبحث.</string>
+    <string name="vault_unlock_biometric">افتح بالبصمة</string>
+    <string name="vault_enter_pin">اكتب الرقم السري للخزنة</string>
+    <string name="vault_pin_hint">من 4 لـ 8 أرقام</string>
+    <string name="vault_pin_wrong">الرقم السري غلط، جرب تاني.</string>
+    <string name="vault_unlock_btn">فتح</string>
+    <string name="vault_empty">الخزنة الخاصة فاضية لسه.</string>
+    <string name="vault_move_out">طلعه من الخزنة</string>
+    <string name="vault_set_pin_title">تعيين / تغيير الرقم السري</string>
+    <string name="vault_pin_saved">تم حفظ الرقم السري</string>
+
+    <!-- Prompt 4: Complete Settings -->
+    <string name="settings_manage_rules">إدارة القواعد الذكية</string>
+    <string name="settings_manage_rules_desc">تصنيف الروابط والملفات والفيديوهات تلقائي</string>
+    <string name="settings_default_view">طريقة العرض الافتراضية</string>
+    <string name="settings_font_scale">حجم الخط</string>
+    <string name="settings_font_small">صغير</string>
+    <string name="settings_font_normal">عادي</string>
+    <string name="settings_font_large">كبير</string>
+    <string name="settings_biometric_enable">تفعيل فتح الخزنة بالبصمة</string>
+    <string name="settings_biometric_enable_desc">استخدم بصمة الإصبع أو الوجه لفتح الخزنة</string>
+    <string name="settings_change_pin">تعيين أو تغيير الرقم السري</string>
+    <string name="settings_section_data">البيانات والمساحة</string>
+    <string name="settings_storage_analyzer">المساحة والمكررات</string>
+    <string name="settings_storage_analyzer_desc">شوف أكبر الملفات وامسح النسخ المكررة</string>
+    <string name="settings_auto_purge">تنظيف المقروء تلقائي (بعد 30 يوم)</string>
+    <string name="settings_auto_purge_desc">بيستثني العناصر المثبتة والمفضلة</string>
+    <string name="settings_backup_export">نسخ احتياطي كامل (ZIP + JSON)</string>
+    <string name="settings_backup_export_desc">احفظ كل بياناتك وملفاتك وصورك في أي مكان</string>
+    <string name="settings_backup_restore">استرجاع نسخة احتياطية (ZIP)</string>
+    <string name="settings_backup_restore_desc">استورد نسخة دروبلي القديمة بسهولة</string>
+    <string name="settings_backup_done">النسخة تمت بنجاح (%1$d عنصر)</string>
+    <string name="settings_backup_failed">حصلت مشكلة في النسخ الاحتياطي، جرب تاني.</string>
+    <string name="settings_trash">سلة المحذوفات</string>
+    <string name="settings_trash_desc">استرجع أو امسح العناصر نهائياً</string>
+    <string name="settings_section_reminders_about">التذكيرات وعن التطبيق</string>
+    <string name="settings_widget_guide_title">ويدجت الشاشة الرئيسية</string>
+    <string name="settings_widget_guide_desc">دوس مطول على الشاشة الرئيسية وضيف ويدجت دروبلي للوصول السريع.</string>
+
+    <!-- Prompt 4: Storage & Duplicates -->
+    <string name="storage_title">المساحة والمكررات</string>
+    <string name="storage_total_used">إجمالي المساحة المحلية</string>
+    <string name="storage_largest_files">أكبر الملفات</string>
+    <string name="storage_duplicates">الروابط والملفات المكررة</string>
+    <string name="storage_no_duplicates">مفيش حاجة مكررة — صندوقك نضيف!</string>
+    <string name="storage_clean_dup">امسح</string>
+
+    <!-- Prompt 4: Trash -->
+    <string name="trash_title">سلة المحذوفات</string>
+    <string name="trash_empty">سلة المحذوفات فاضية.</string>
+    <string name="trash_empty_all">تفريغ السلة</string>
+    <string name="trash_empty_confirm">تمسح كل العناصر نهائياً؟ مفيش تراجع بعد كده.</string>
+    <string name="trash_restore">استرجاع</string>
+    <string name="trash_delete_forever">مسح نهائي</string>
+
+
+    <!-- Prompt 5: Widget & Timeline -->
+    <string name="widget_title">صندوق دروبلي</string>
+    <string name="widget_quick_add">إضافة سريعة +</string>
+    <string name="widget_empty">شير أي حاجة وهتظهر آخر إضافاتك هنا.</string>
+    <string name="home_columns_badge">%1$d أعمدة</string>
+
+</resources>
