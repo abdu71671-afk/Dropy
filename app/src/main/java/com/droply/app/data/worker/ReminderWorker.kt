@@ -43,7 +43,7 @@ class ReminderWorker(
         )
 
         val notification = NotificationCompat.Builder(applicationContext, CHANNEL_ID)
-            .setSmallIcon(R.mipmap.ic_launcher)
+            .setSmallIcon(R.drawable.droply_brand_logo)
             .setContentTitle(applicationContext.getString(R.string.reminder_notif_title))
             .setContentText(title)
             .setPriority(NotificationCompat.PRIORITY_DEFAULT)

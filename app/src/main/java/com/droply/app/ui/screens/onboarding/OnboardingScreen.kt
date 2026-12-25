@@ -109,7 +109,7 @@ fun OnboardingScreen(
                 horizontalArrangement = Arrangement.spacedBy(DroplySpacing.Sm)
             ) {
                 Image(
-                    painter = painterResource(R.mipmap.ic_launcher),
+                    painter = painterResource(R.drawable.droply_brand_logo),
                     contentDescription = stringResource(R.string.app_name),
                     modifier = Modifier
                         .size(34.dp)
